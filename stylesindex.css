@@ -1,0 +1,7 @@
+body {
+	background-image: url(gifs/spacefly.gif);
+	background-position: center;
+	background-attachment: fixed;
+	background-size: 1500px;
+	color: white;
+}
