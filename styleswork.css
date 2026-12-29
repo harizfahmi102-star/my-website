@@ -1,0 +1,30 @@
+body {
+	background-color: gray;
+	background-image: url(gifs/Galaxy-4K.gif);
+	background-position: center;
+	background-attachment: fixed;
+	background-size: 1500px;
+	font-family: Fantasy, Copperplate;
+	color: white;
+}
+
+h1 {
+	font-family: "Brush Script MT";
+}
+
+p {
+	font-family: "Courier New", monospace;
+}
+
+div {
+	color: black;
+	text-shadow: black;
+    background-color: lightgrey;
+    width: 1000px;
+    border: 5px solid green;
+}
+
+h2 {
+	background-color: ;
+	width: 1000px;
+}
