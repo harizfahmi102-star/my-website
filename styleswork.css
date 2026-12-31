@@ -59,6 +59,7 @@ div {
     border: 5px solid MidnightBlue;
 	outline: solid black;
 	text-shadow: none;
+	border-radius: 10px;
 	a {
 		color: black;
 	}
@@ -67,4 +68,9 @@ div {
 h2 {
 	background-color: ;
 	width: 1000px;
+}
+
+img {
+	border: 5px solid MidnightBlue;
+	border-radius: 10px;
 }

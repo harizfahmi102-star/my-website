@@ -39,9 +39,10 @@ div {
     border: 5px solid MidnightBlue;
 	outline: solid black;
 	text-shadow: none;
+	border-radius: 10px;
 }
 
 img {
 	border: 5px solid MidnightBlue;
-	outline: solid black;
+	border-radius: 10px;
 }

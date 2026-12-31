@@ -1,0 +1,67 @@
+body {
+	background-image: url(gifs/Galaxy-4K.gif);
+	background-position: center;
+	background-attachment: fixed;
+	background-size: 1500px;
+	font-family: Monospace, "Courier New";
+	color: white;
+	text-shadow: 2px 2px black;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+  iframe {
+	  float: right;
+	  padding: 5px;
+  }
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+h1 {
+	font-family: "Brush Script MT";
+	font-size: 100px;
+}
+
+button {
+	background: #111111;
+	border: 10px black;
+	font-size: 50px;
+	padding: 15px;
+	border-radius: 10px;
+}
+
+a {
+	color: white;
+	text-decoration: none;
+	font-family: Monospace, "Courier New";
+}
+
+div {
+	color: black;
+	text-shadow: black;
+    background-color: #AEAECD;
+    width: 300px;
+    border: 5px solid MidnightBlue;
+	text-shadow: none;
+	border-radius: 10px;
+	font-size: 20px;
+	padding: 10px;
+	a {
+		color: black;
+	}
+}
