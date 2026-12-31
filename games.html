@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <ul>
+     <li><a href="my_first_page.html">Home</a></li>
+     <li><a href="profile.html">Profile</a></li>
+     <li><a href="socials.html">Socials</a></li>
+     <li><a href="games.html">Games</a></li>
+	 <li><a href="https://www.google.com/">Google</a></li>
+	</ul>
+
+  <main class="game">
+    <header class="top-bar">
+      <h1>Space Dodger</h1>
+      <p>Score <strong id="score">0</strong></p>
+      <p>Level <strong id="level">1</strong></p>
+      <p>Highest Score <strong id="best">0</strong></p>
+      <div id="lives" class="lives" role="img" aria-label="3 nyawa"></div>
+    </header>
+
+    <div class="stage">
+      <canvas id="canvas" width="800" height="500"></canvas>
+
+      <section id="panel" class="panel">
+        <h2 id="panel-title">Ready?</h2>
+        <p id="panel-text">Dodge Asteroids, Get Crystal Hearts and Hitting Asteroids Cost You a Life.</p>
+        <button id="start-btn" type="button">START</button>
+      </section>
+    </div>
+
+    <p class="help">Move Spaceship with Mouse, Keyboard or Touch</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
